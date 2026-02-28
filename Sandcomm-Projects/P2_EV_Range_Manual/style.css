@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 30px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.logo-area {
+  width: 120px;
+}
+
+.logo-area img {
+  max-width: 100%;
+}
+
+.title-area {
+  margin-left: 20px;
+}
+
+.title-area h1 {
+  margin: 0;
+  color: #003366;
+}
+
+.title-area p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #555;
+}
+
+.card {
+  background: #ffffff;
+  max-width: 520px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.input-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+input[type="range"], select {
+  width: 100%;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #004d99;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  font-size: 18px;
+  text-align: center;
+  border-radius: 8px;
+  background: #eeeeee;
+}

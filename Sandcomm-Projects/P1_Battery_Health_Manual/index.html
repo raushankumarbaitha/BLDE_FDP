@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI-Based EV Battery Health Predictor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo-area">
+      <!-- Replace src later with Sandcomm logo -->
+      <img src="logo.png" alt="Sandcomm Logo" />
+    </div>
+
+    <div class="title-area">
+      <h1>AI-Based EV Battery Health Predictor</h1>
+      <p>
+        FDP Demo | Trainer: <b>Raushan Kumar Baitha</b><br>
+        Representing: <b>Sandcomm Electronics Pvt. Ltd.</b>
+      </p>
+    </div>
+  </header>
+
+  <!-- Main Card -->
+  <div class="card">
+
+    <div class="input-group">
+      <label>Charge Cycles: <span id="cyclesVal">500</span></label>
+      <input type="range" id="cycles" min="0" max="2000" value="500">
+    </div>
+
+    <div class="input-group">
+      <label>Battery Temperature (°C): <span id="tempVal">30</span></label>
+      <input type="range" id="temp" min="20" max="60" value="30">
+    </div>
+
+    <div class="input-group">
+      <label>Battery Voltage (V): <span id="voltVal">380</span></label>
+      <input type="range" id="volt" min="300" max="420" value="380">
+    </div>
+
+    <button onclick="predictBatteryHealth()">
+      Predict Battery Health
+    </button>
+
+    <div id="result" class="result">
+      Battery Health: --
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

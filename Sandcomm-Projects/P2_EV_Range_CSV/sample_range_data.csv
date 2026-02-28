@@ -1,0 +1,16 @@
+battery,speed,mode,load
+80,60,normal,2
+90,45,eco,1
+70,80,sport,3
+60,50,normal,4
+85,55,eco,2
+75,65,normal,2
+95,40,eco,1
+65,70,sport,2
+50,55,normal,3
+88,48,eco,2
+72,60,normal,1
+68,75,sport,4
+92,42,eco,1
+58,62,normal,2
+83,50,eco,3

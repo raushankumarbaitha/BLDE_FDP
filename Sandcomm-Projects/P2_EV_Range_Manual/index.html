@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI-Based EV Range Prediction</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo-area">
+      <img src="logo.png" alt="Sandcomm Logo">
+    </div>
+
+    <div class="title-area">
+      <h1>AI-Based EV Range Prediction</h1>
+      <p>
+        FDP Demo | Trainer: <b>Raushan Kumar Baitha</b><br>
+        Representing: <b>Sandcomm Electronics Pvt. Ltd.</b>
+      </p>
+    </div>
+  </header>
+
+  <!-- Main Card -->
+  <div class="card">
+
+    <div class="input-group">
+      <label>Battery Level (%): <span id="batteryVal">80</span></label>
+      <input type="range" id="battery" min="10" max="100" value="80">
+    </div>
+
+    <div class="input-group">
+      <label>Vehicle Speed (km/h): <span id="speedVal">60</span></label>
+      <input type="range" id="speed" min="20" max="120" value="60">
+    </div>
+
+    <div class="input-group">
+      <label>Driving Mode:</label>
+      <select id="mode">
+        <option value="eco">Eco</option>
+        <option value="normal" selected>Normal</option>
+        <option value="sport">Sport</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label>Passenger Load:</label>
+      <select id="load">
+        <option value="1">1 Passenger</option>
+        <option value="2" selected>2 Passengers</option>
+        <option value="3">3 Passengers</option>
+        <option value="4">4 Passengers</option>
+      </select>
+    </div>
+
+    <button onclick="predictRange()">
+      Predict Driving Range
+    </button>
+
+    <div id="result" class="result">
+      Estimated Range: --
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

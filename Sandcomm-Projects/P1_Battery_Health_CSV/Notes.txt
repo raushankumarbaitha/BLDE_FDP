@@ -1,0 +1,20 @@
+P1 – BATTERY HEALTH PREDICTION (CSV VERSION)
+
+This demonstration shows an AI-based Battery Health Prediction system using historical data.
+
+In this version, instead of manual inputs, we use a CSV file that represents battery data collected over time.
+Each row in the CSV corresponds to one battery usage record containing charge cycles, temperature, and voltage.
+
+The CSV file simulates data logged from the Battery Management System (BMS) during regular vehicle operation.
+
+Once a record is selected, the system processes the values using an AI-style decision logic to estimate battery health.
+
+For teaching clarity, we use a rule-based logic so that faculty and students can clearly understand how each parameter affects battery degradation.
+
+In real-world EV systems, the same workflow is used, but the decision logic is replaced by trained machine learning models built on large historical datasets.
+
+This demo highlights how AI systems work with historical data for predictive maintenance and early fault prevention.
+
+The approach aligns with industry practices while remaining simple and suitable for academic labs, FDPs, and student projects.
+
+This also reflects Sandcomm Electronics’ philosophy of providing solutions in a simpler and more understandable way.

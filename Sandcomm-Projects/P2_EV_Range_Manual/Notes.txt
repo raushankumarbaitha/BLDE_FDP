@@ -1,0 +1,15 @@
+P2 – EV RANGE PREDICTION (MANUAL VERSION)
+
+This demonstration focuses on predicting the remaining driving range of an electric vehicle based on current driving conditions.
+
+The inputs provided manually represent real-time parameters such as battery level, vehicle speed, driving mode, and passenger load.
+
+These parameters directly influence energy consumption in an electric vehicle and are commonly monitored by onboard controllers.
+
+The prediction logic simulates how AI models learn energy usage patterns from past driving data to estimate the remaining range.
+
+By changing the inputs, participants can clearly observe how higher speed, heavier load, or sport mode reduces driving range, while eco mode improves efficiency.
+
+For academic clarity, a simplified rule-based model is used to make the decision process transparent.
+
+In industry-grade systems, this logic is replaced by regression-based or neural network models trained on real driving datasets.

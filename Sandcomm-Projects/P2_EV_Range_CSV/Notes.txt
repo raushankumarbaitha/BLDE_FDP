@@ -1,0 +1,21 @@
+P2 – EV RANGE PREDICTION (CSV VERSION)
+
+This version of the EV Range Prediction system demonstrates how AI models work with historical driving data.
+
+The CSV file represents logged trip data, where each row corresponds to one driving scenario with battery level, speed, driving mode, and load.
+
+By selecting a record from the CSV file, the system processes the data to estimate the remaining driving range.
+
+This simulates how real EV systems analyze past trips to understand energy consumption patterns.
+
+Using CSV-based inputs helps bridge the gap between theoretical AI concepts and practical, data-driven systems.
+
+For teaching purposes, a transparent rule-based logic is used so that the relationship between inputs and output is clearly visible.
+
+In real applications, the same data pipeline feeds trained machine learning models deployed in the vehicle or cloud platforms.
+
+This demo emphasizes the importance of clean data, preprocessing, and validation before AI inference.
+
+It demonstrates a complete AI workflow: data collection, data selection, decision logic, and output generation.
+
+This approach aligns well with Sandcomm Electronics’ focus on practical, scalable, and simplified technological solutions.

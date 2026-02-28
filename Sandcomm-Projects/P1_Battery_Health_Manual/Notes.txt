@@ -1,0 +1,19 @@
+FDP SPEAKING NOTES – EV BATTERY HEALTH PREDICTOR
+
+This demonstration represents an AI-based Battery Health Monitoring system for Electric Vehicles.
+The purpose of this demo is to show how intelligence is added on top of raw electronic sensor data.
+
+The sliders shown in the interface represent real-time sensor values obtained from the Battery Management System (BMS), such as charge cycles, battery temperature, and voltage.
+In an actual EV, these parameters are continuously captured using embedded sensors and controllers.
+
+For teaching clarity and academic understanding, this system uses a rule-based AI decision logic.
+This approach allows faculty and students to clearly understand how each input parameter influences the battery health, without hiding the logic inside a black-box model.
+
+In industry-grade EV systems, the same input parameters are fed into trained machine learning models developed using historical battery data.
+The overall system architecture remains the same — only the intelligence layer evolves from rule-based logic to data-driven models.
+
+This makes the demo ideal for FDPs, laboratory sessions, and student projects, as it balances simplicity with real-world relevance.
+Faculty can later replace the rule-based logic with Python-based machine learning models without changing the system design.
+
+This demonstration aligns strongly with Sandcomm Electronics’ vision of providing solutions in a simpler way.
+The focus is on clarity, practicality, and scalable system design, which are essential for both academic learning and industry adoption.

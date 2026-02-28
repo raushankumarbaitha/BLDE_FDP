@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI-Based EV Range Prediction (CSV)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo-area">
+      <img src="logo.png" alt="Sandcomm Logo">
+    </div>
+
+    <div class="title-area">
+      <h1>AI-Based EV Range Prediction</h1>
+      <p>
+        FDP Demo (CSV-Based)<br>
+        Trainer: <b>Raushan Kumar Baitha</b><br>
+        Representing: <b>Sandcomm Electronics Pvt. Ltd.</b>
+      </p>
+    </div>
+  </header>
+
+  <!-- Card -->
+  <div class="card">
+
+    <label><b>Upload Driving Data (CSV)</b></label>
+    <input type="file" id="csvFile" accept=".csv">
+
+    <label>Select Record:</label>
+    <select id="rowSelect"></select>
+
+    <button onclick="processCSV()">Predict Driving Range</button>
+
+    <div id="result" class="result">
+      Estimated Range: --
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
